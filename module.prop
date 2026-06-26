@@ -1,0 +1,7 @@
+id=gfxgamerlab
+name=GFX Gamer Lab - Game Performance Optimizer
+version=v1.0
+versionCode=1
+author=GfxGamerLab
+description=Real ADB-based gaming optimizations - auto background app killer, refresh rate boost, animation tuning, ping diagnostics. No fake claims, no root required.
+axeronPlugin=1
